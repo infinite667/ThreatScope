@@ -1,0 +1,95 @@
+// Prisma schema for ThreatScope
+// MySQL (production: iFastNet cPanel) | SQLite (local dev fallback)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+// ─── User model ───────────────────────────────────────────────────────────
+model User {
+  id            String    @id @default(cuid())
+  name          String
+  email         String    @unique
+  password      String    // bcrypt hashed
+  role          Role      @default(USER)
+  emailVerified DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  scans         Scan[]
+
+  @@map("users")
+}
+
+enum Role {
+  GUEST
+  USER
+  ADMIN
+}
+
+// ─── Scan model ───────────────────────────────────────────────────────────
+model Scan {
+  id          String     @id @default(cuid())
+  type        ScanType
+  status      ScanStatus @default(PENDING)
+
+  // Submitted by — null = guest
+  userId      String?
+  user        User?      @relation(fields: [userId], references: [id], onDelete: SetNull)
+  guestEmail  String?    // email for guest notifications
+
+  // File metadata
+  filename    String?
+  fileSize    String?
+  mimeType    String?
+
+  // URL input
+  url         String?    @db.Text
+
+  // Hashes
+  md5         String?
+  sha1        String?
+  sha256      String?    @db.VarChar(64)
+
+  // Scoring
+  riskScore   Int        @default(0)
+  riskLabel   RiskLabel  @default(UNKNOWN)
+
+  // Raw analysis data (JSON)
+  analysisJson String?   @db.LongText
+
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+
+  @@index([sha256])
+  @@index([userId])
+  @@index([guestEmail])
+  @@map("scans")
+}
+
+enum ScanType {
+  FILE
+  URL
+  EMAIL
+  IP
+  HASH
+}
+
+enum ScanStatus {
+  PENDING
+  PROCESSING
+  DONE
+  ERROR
+}
+
+enum RiskLabel {
+  CLEAN
+  SUSPICIOUS
+  MALICIOUS
+  UNKNOWN
+}
