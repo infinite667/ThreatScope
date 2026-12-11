@@ -92,4 +92,8 @@ Please **do not** commit your `.env` file or hardcode any API keys/passwords in 
 
 **Murat Mehmeti** — [infinite667](https://github.com/infinite667)
 
-[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GITHUB-INFINITE667-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/infinite667)
+
+</div>
