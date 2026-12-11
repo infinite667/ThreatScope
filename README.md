@@ -1,5 +1,29 @@
 # ThreatScope
 
+<div align="center">
+
+![Language: TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square) ![Target: Web](https://img.shields.io/badge/Target-Web-2563EB?style=flat-square) ![Project: Threat Intelligence App](https://img.shields.io/badge/Project-Threat%20Intelligence%20App-5B6CFF?style=flat-square)
+
+*A Next.js threat-intelligence application that brings provider lookups, authentication, and data storage into one dashboard.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Features](#features)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+- [Production Deployment](#production-deployment)
+- [Security](#security)
+- [Maintainer](#maintainer)
+
+---
+
 > A Next.js threat-intelligence application that brings provider lookups, authentication, and data storage into one dashboard.
 
 ThreatScope is a modern, full-stack Next.js web application designed to analyze and query potential threats, integrating with top threat intelligence sources like VirusTotal and AlienVault OTX. 
@@ -63,3 +87,7 @@ Please **do not** commit your `.env` file or hardcode any API keys/passwords in 
 
 ---
 *Created by [infinite667](https://github.com/infinite667)*
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
