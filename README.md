@@ -16,11 +16,11 @@
 
 - [Features](#features)
 - [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
 - [Production Deployment](#production-deployment)
 - [Security](#security)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
@@ -88,6 +88,8 @@ Please **do not** commit your `.env` file or hardcode any API keys/passwords in 
 ---
 *Created by [infinite667](https://github.com/infinite667)*
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
