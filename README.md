@@ -1,5 +1,7 @@
 # ThreatScope
 
+> A Next.js threat-intelligence application that brings provider lookups, authentication, and data storage into one dashboard.
+
 ThreatScope is a modern, full-stack Next.js web application designed to analyze and query potential threats, integrating with top threat intelligence sources like VirusTotal and AlienVault OTX. 
 
 ## Features
