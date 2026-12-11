@@ -1,4 +1,4 @@
-# ThreatScope
+<h1 align="center">ThreatScope</h1>
 
 <div align="center">
 
